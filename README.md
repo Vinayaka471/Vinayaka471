@@ -1,175 +1,161 @@
- <div align="center">
-
-# Hi, I'm Vinayaka 👋
-
-### Full-Stack Developer | Mobile App Developer
-
-Building scalable web platforms, mobile applications, and practical software solutions.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vinayaka-h-3b8823334)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinayakah47@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Vinayaka471&style=for-the-badge&color=38BDF8)
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a Full-Stack and Mobile Developer with a degree in Information Science and Engineering from PESITM, Shivamogga.
-
-I enjoy building complete software products — from designing database architectures and developing backend APIs to creating responsive web applications and mobile experiences.
-
-- 🚀 Developing real-world web and mobile applications.
-- 📱 Building cross-platform applications using Flutter.
-- ⚙️ Developing backend systems using Laravel, Go, and Java.
-- 🌐 Working with modern frontend technologies.
-- 🤖 Exploring AI integrations and multilingual applications.
-- 🧠 Improving my knowledge of system design, DSA, and scalable architectures.
-- 🤝 Open to full-time opportunities, freelance projects, and collaborations.
-
-**Current focus:** Full-Stack Development, Backend Engineering & Scalable Applications.
-
----
-
-## 🚀 Featured Projects
-
-### 1. Messenger Platform
-**Real-Time Communication Platform**
-
-A messaging platform focused on real-time communication, media sharing, and modern messaging experiences.
-
-- OTP-based authentication
-- Real-time messaging using WebSockets
-- Media sharing and notifications
-- Voice and video calling
-
-**Technologies:** Flutter · Go · Next.js · PostgreSQL · Redis · WebRTC · Docker
-
-### 2. Navodaya & Morarji Entrance Exam
-**Educational Technology Platform**
-
-An educational platform designed to help students prepare for competitive entrance examinations.
-
-- Mobile application for students
-- Web-based learning portal
-- Admin panel for content management
-- Examination preparation resources
-
-**Technologies:** Flutter · Laravel · MySQL
-
-[View Repository](https://github.com/Vinayaka471/Navodaya-Morarji-App-and-Website)
-
-### 3. NearByBooks
-**Local Book Marketplace**
-
-A community-driven marketplace connecting book buyers and sellers within their local areas.
-
-- Browse and discover books
-- Local book marketplace
-- User and book management
-- Web platform and administration
-
-**Technologies:** Laravel · PHP · Blade · MySQL
-
-[View Repository](https://github.com/Vinayaka471/Nearby-Books)
-
-### 4. Multilingual AI Applications
-**AI-Powered Regional Language Applications**
-
-Developing AI-powered applications that make AI technology more accessible to Indian language users.
-
-- Kannada, Hindi, Tamil, Telugu, and Malayalam support
-- AI-powered conversations
-- Regional language experiences
-- AI API integrations
-
-**Technologies:** Flutter · Dart · AI/LLM APIs · Firebase
-
----
-
-## 🛠️ Technical Skills
-
-### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-### Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### Backend Development
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### Databases & Infrastructure
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-
-### Developer Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## 📊 GitHub Statistics
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=220&section=header&text=Vinayaka%20H&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=20&animation=twinkling" width="100%" />
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vinayaka471&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<a href="https://github.com/Vinayaka471">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+real-world+web+%26+mobile+apps;Flutter+%E2%80%A2+Go+%E2%80%A2+Laravel+%E2%80%A2+Next.js;Real-time+systems+with+WebSockets+%26+WebRTC;AI+apps+for+Indian+languages;Open+to+full-time+%26+freelance+work" alt="Typing SVG" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinayaka471&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<br/>
 
-### 🔥 Contribution Streak
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Vinayaka471&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Vinayaka's GitHub Contribution Streak" />
-
-### 📈 Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinayaka471&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity Graph" />
+<a href="https://www.linkedin.com/in/vinayaka-h-3b8823334"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vinayakah47@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Vinayaka471"><img src="https://img.shields.io/github/followers/Vinayaka471?label=Followers&style=for-the-badge&logo=github&color=1E293B" /></a>
+<img src="https://komarev.com/ghpvc/?username=Vinayaka471&label=Profile%20Views&style=for-the-badge&color=38BDF8" />
 
 </div>
 
----
+<br/>
 
-## 🎯 Currently Working On
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-- Building scalable backend services.
-- Improving real-time application architecture.
-- Developing full-stack applications.
-- Learning advanced system design and problem solving.
-- Exploring modern technologies and AI integrations.
+<table>
+<tr>
+<td width="55%" valign="top">
 
----
+I'm a **Full-Stack and Mobile Developer** with a degree in Information Science and Engineering from **PESITM, Shivamogga**.
+
+I like owning a product end to end — designing the database, writing the backend APIs, and shipping the web and mobile apps that sit on top.
+
+- 📱 Cross-platform apps with **Flutter**
+- ⚙️ Backend services in **Go**, **Laravel** and **Java**
+- ⚡ Real-time systems — WebSockets, WebRTC, Redis
+- 🤖 AI apps for **Kannada, Hindi, Tamil, Telugu & Malayalam** users
+- 🧠 Currently sharpening system design and DSA
+
+</td>
+<td width="45%" valign="top">
+
+```yaml
+name: Vinayaka H
+role: Full-Stack & Mobile Developer
+location: Karnataka, India
+education: B.E. ISE — PESITM Shivamogga
+
+focus:
+  - Backend engineering
+  - Scalable architectures
+  - Real-time applications
+
+open_to:
+  - Full-time roles
+  - Freelance projects
+  - Collaborations
+```
+
+</td>
+</tr>
+</table>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 Messenger Platform
+Real-time messaging with OTP login, media sharing, push notifications, and voice/video calls.
+
+<img src="https://skillicons.dev/icons?i=flutter,go,nextjs,postgres,redis,docker" height="32" />
+
+`WebSockets` `WebRTC` `Real-time`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Navodaya & Morarji Exam Prep
+Student app, web learning portal and admin panel for entrance exam preparation (Navodaya, Morarji, NMMS, NTSE).
+
+<img src="https://skillicons.dev/icons?i=flutter,laravel,mysql" height="32" />
+
+<a href="https://github.com/Vinayaka471/Navodaya-Morarji-App-and-Website"><img src="https://img.shields.io/badge/View_Repo-1E293B?style=flat-square&logo=github" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 NearByBooks
+A local marketplace connecting second-hand book buyers and sellers in their own area, with full admin tooling.
+
+<img src="https://skillicons.dev/icons?i=laravel,php,mysql,bootstrap" height="32" />
+
+<a href="https://github.com/Vinayaka471/Nearby-Books"><img src="https://img.shields.io/badge/View_Repo-1E293B?style=flat-square&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Multilingual AI Apps
+AI-powered conversations in Kannada, Hindi, Tamil, Telugu and Malayalam — making AI usable for regional language speakers.
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" height="32" />
+
+`LLM APIs` `Indian Languages`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&perline=10" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,bootstrap&perline=10" />
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=go,laravel,php,java,spring,python&perline=10" />
+
+**Databases & Infra**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,firebase,docker,cloudflare&perline=10" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=10" />
+
+</div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vinayaka471&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinayaka471&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0F172A&title_color=38BDF8" />
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=Vinayaka471&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinayaka471&bg_color=0F172A&color=38BDF8&line=1E3A8A&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" alt="Contribution Graph" />
+
+</div>
+
+## 🖥️ Live Terminal
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=600&color=38BDF8&background=0F172AFF&multiline=true&repeat=true&width=760&height=260&lines=%24+whoami;%3E+vinayaka+--role+full-stack+--role+mobile;%24+cat+stack.txt;%3E+Flutter+%7C+Go+%7C+Laravel+%7C+Next.js+%7C+PostgreSQL+%7C+Redis;%24+git+log+--oneline+-3;%3E+messenger-platform%3A+websockets+%2B+webrtc+calls;%3E+exam-prep%3A+app+%2B+portal+%2B+admin+panel+shipped;%24+.%2Fhire-me.sh+%26%26+echo+%22open+to+work+%E2%9C%94%22" alt="terminal animation" />
+</div>
 
 ## 🤝 Let's Connect
 
 <div align="center">
 
-### Have an interesting project or job opportunity?
+**Have an interesting project or job opportunity?** I'm always happy to talk with developers, recruiters and people building meaningful products.
 
-I'm always interested in connecting with developers, recruiters, and people building meaningful products.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vinayaka-h-3b8823334)
-
-[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinayakah47@gmail.com)
-
-**Thanks for visiting my profile! ⭐**
+<a href="https://www.linkedin.com/in/vinayaka-h-3b8823334"><img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vinayakah47@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" />
