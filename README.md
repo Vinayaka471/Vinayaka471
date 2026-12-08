@@ -24,7 +24,7 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a **Full-Stack and Mobile Developer** with a degree in Information Science and Engineering from **PESITM, Shivamogga**.
+I'm a **Full-Stack and Mobile App Developer** with a degree in Information Science and Engineering from **PESITM, Shivamogga**.
 
 I like owning a product end to end — designing the database, writing the backend APIs, and shipping the web and mobile apps that sit on top.
 
