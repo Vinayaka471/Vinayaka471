@@ -1,0 +1,112 @@
+name: Activity graph
+
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  graph:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw graph
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import urllib.request
+          from datetime import date
+
+          LOGIN = os.environ.get("GH_USER", "Vinayaka471")
+          OUT = os.environ.get("OUT", "github-profile/assets/activity-graph.svg")
+          DAYS = 31
+
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  weeks { contributionDays { date contributionCount } }
+                }
+              }
+            }
+          }"""
+
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": LOGIN}}).encode(),
+              headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"},
+          )
+          weeks = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+          days = [(d["date"], d["contributionCount"]) for w in weeks for d in w["contributionDays"]][-DAYS:]
+
+          W, H = 1000, 300
+          left, right, top, bottom = 60, 30, 60, 50
+          plot_w, plot_h = W - left - right, H - top - bottom
+          peak = max(4, max(c for _, c in days))
+          step = plot_w / (len(days) - 1)
+
+          points = [(left + i * step, top + plot_h - c / peak * plot_h) for i, (_, c) in enumerate(days)]
+          line = " ".join(f"{x:.1f},{y:.1f}" for x, y in points)
+          area = f"M{left},{top + plot_h} L" + " L".join(f"{x:.1f},{y:.1f}" for x, y in points) + f" L{left + plot_w},{top + plot_h} Z"
+          total = sum(c for _, c in days)
+
+          grid = ""
+          for i in range(5):
+              value = round(peak * i / 4)
+              y = top + plot_h - plot_h * i / 4
+              grid += (f'<line x1="{left}" y1="{y:.1f}" x2="{left + plot_w}" y2="{y:.1f}" stroke="#1E293B"/>'
+                       f'<text x="{left - 10}" y="{y + 4:.1f}" text-anchor="end" class="label">{value}</text>')
+
+          ticks = ""
+          for i, (d, _) in enumerate(days):
+              if i % 5 == 0 or i == len(days) - 1:
+                  x = left + i * step
+                  ticks += f'<text x="{x:.1f}" y="{H - 22}" text-anchor="middle" class="label">{date.fromisoformat(d).strftime("%d %b")}</text>'
+
+          dots = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" class="dot" style="animation-delay:{1.2 + i * 0.03:.2f}s"/>'
+                         for i, (x, y) in enumerate(points))
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
+          <defs>
+          <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".45"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient>
+          <clipPath id="reveal"><rect x="0" y="0" width="0" height="{H}"><animate attributeName="width" from="0" to="{W}" dur="1.6s" fill="freeze"/></rect></clipPath>
+          </defs>
+          <style>
+          .label {{ font: 11px 'JetBrains Mono', Consolas, monospace; fill: #64748B; }}
+          .title {{ font: 700 17px 'Segoe UI', system-ui, sans-serif; fill: #F8FAFC; }}
+          .sub {{ font: 12px 'JetBrains Mono', Consolas, monospace; fill: #38BDF8; }}
+          .line {{ fill: none; stroke: #38BDF8; stroke-width: 2.5; stroke-linejoin: round; }}
+          .dot {{ fill: #fff; stroke: #1E3A8A; stroke-width: 2; opacity: 0; animation: pop .3s ease-out forwards; }}
+          @keyframes pop {{ to {{ opacity: 1; }} }}
+          </style>
+          <rect width="{W}" height="{H}" rx="14" fill="#0F172A"/>
+          <text x="{left}" y="34" class="title">Contribution Activity</text>
+          <text x="{W - right}" y="34" text-anchor="end" class="sub">{total} contributions · last {DAYS} days</text>
+          {grid}{ticks}
+          <g clip-path="url(#reveal)"><path d="{area}" fill="url(#fill)"/><polyline points="{line}" class="line"/></g>
+          {dots}
+          </svg>
+          '''
+
+          os.makedirs(os.path.dirname(OUT), exist_ok=True)
+          with open(OUT, "w") as f:
+              f.write(svg)
+          print(f"wrote {OUT} ({total} contributions)")
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-profile/assets/activity-graph.svg
+          git diff --cached --quiet || git commit -m "Update activity graph"
+          git push
