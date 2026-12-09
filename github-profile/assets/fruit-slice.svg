@@ -1,103 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0F172A"/>
-      <stop offset="1" stop-color="#312E81"/>
-    </linearGradient>
-    <radialGradient id="sun">
-      <stop offset="0" stop-color="#F472B6" stop-opacity=".9"/>
-      <stop offset=".6" stop-color="#F472B6" stop-opacity=".35"/>
-      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <clipPath id="frame"><rect width="1000" height="300" rx="18"/></clipPath>
-  </defs>
-  <style>
-    .speed { animation: speed 1.4s linear infinite; }
-    @keyframes speed { from { transform: translateX(0) } to { transform: translateX(-1000px) } }
-    .kanji { font: 900 150px 'Hiragino Mincho ProN','Noto Serif JP','Yu Mincho',serif; fill: #F8FAFC; opacity: .06; }
-    .title { font: 800 26px 'JetBrains Mono','Fira Code',Consolas,monospace; fill: #F8FAFC; letter-spacing: 2px; }
-    .sub { font: 500 13px 'JetBrains Mono','Fira Code',Consolas,monospace; fill: #F9A8D4; }
-    .pop { font: 800 18px 'JetBrains Mono','Fira Code',Consolas,monospace; fill: #FDE68A; }
-    .combo { font: 900 22px 'JetBrains Mono','Fira Code',Consolas,monospace; fill: #FDE68A; animation: combo 6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes combo { 0%,60% { opacity: 0; transform: scale(.4) } 66% { opacity: 1; transform: scale(1.25) } 72%,92% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(1) } }
-  </style>
-  <g clip-path="url(#frame)">
-  <rect width="1000" height="300" fill="url(#sky)"/>
-  <circle cx="500" cy="300" r="230" fill="url(#sun)"/>
-  <text x="500" y="230" class="kanji" text-anchor="middle">斬る</text>
+<!-- Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:38BDF8&height=220&section=header&text=Vinayaka%20H&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=58&descSize=20&animation=twinkling" width="100%" />
 
-  <!-- anime speed lines -->
-  <g class="speed" stroke="#C7D2FE" stroke-linecap="round" opacity=".18">
-    <line x1="100" y1="40" x2="260" y2="40" stroke-width="2"/>
-    <line x1="520" y1="70" x2="620" y2="70" stroke-width="1.5"/>
-    <line x1="820" y1="30" x2="980" y2="30" stroke-width="2"/>
-    <line x1="1100" y1="40" x2="1260" y2="40" stroke-width="2"/>
-    <line x1="1520" y1="70" x2="1620" y2="70" stroke-width="1.5"/>
-    <line x1="1820" y1="30" x2="1980" y2="30" stroke-width="2"/>
-    <line x1="300" y1="140" x2="380" y2="140" stroke-width="1"/>
-    <line x1="1300" y1="140" x2="1380" y2="140" stroke-width="1"/>
-  </g>
+<div align="center">
 
-  <!-- ground / dojo floor -->
-  <rect x="0" y="262" width="1000" height="40" fill="#0B1022"/>
-  <g stroke="#1E1B4B" stroke-width="2">
-    <line x1="0" y1="262" x2="1000" y2="262"/>
-    <line x1="200" y1="262" x2="200" y2="300"/><line x1="450" y1="262" x2="450" y2="300"/>
-    <line x1="700" y1="262" x2="700" y2="300"/><line x1="900" y1="262" x2="900" y2="300"/>
-  </g>
+<a href="https://github.com/Vinayaka471">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+real-world+web+%26+mobile+apps;Flutter+%E2%80%A2+Go+%E2%80%A2+Laravel+%E2%80%A2+Next.js;Real-time+systems+with+WebSockets+%26+WebRTC;AI+apps+for+Indian+languages;Open+to+full-time+%26+freelance+work" alt="Typing SVG" />
+</a>
 
-  <text x="28" y="44" class="title">SLICE.exe</text>
-  <text x="28" y="66" class="sub">// slicing bugs like fruits</text>
-  <text x="972" y="44" class="combo" text-anchor="end">COMBO ×5!</text>
+<br/>
 
-  <!-- watermelon -->
-  <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.42" dur="6s" begin="0.0s" repeatCount="indefinite" calcMode="discrete"/><animateMotion path="M200 340 Q225.0 85 250 125" dur="6s" begin="0.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.42;1" calcMode="spline" keySplines="0.2 0.7 0.4 1;0 0 1 1"/><g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="6s" begin="0.0s" repeatCount="indefinite"/><circle r="34" fill="#16A34A"/><path d="M-20.4 -27.200000000000003 Q0 0 -20.4 27.200000000000003 M0 -34 Q10.2 0 0 34 M20.4 -27.200000000000003 Q6.800000000000001 0 20.4 27.200000000000003" stroke="#14532D" stroke-width="4" fill="none"/></g></g>
-  <g transform="translate(250 125)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.419;0.42;0.9;1" dur="6s" begin="0.0s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-27.5 -20;-55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="0.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="25;25;-95" keyTimes="0;0.42;1" dur="6s" begin="0.0s" repeatCount="indefinite"/><path d="M0 -34 A34 34 0 0 0 0 34 Z" fill="#16A34A"/><path d="M0 -27.88 A27.88 27.88 0 0 0 0 27.88 Z" fill="#F43F5E"/><ellipse cx="-6" cy="-10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-12" cy="0" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-6" cy="10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-16" cy="-8" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-16" cy="9" rx="1.6" ry="2.6" fill="#111827"/></g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;27.5 -20;55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="0.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="25;25;165" keyTimes="0;0.42;1" dur="6s" begin="0.0s" repeatCount="indefinite"/><path d="M0 -34 A34 34 0 0 1 0 34 Z" fill="#16A34A"/><path d="M0 -27.88 A27.88 27.88 0 0 1 0 27.88 Z" fill="#F43F5E"/><ellipse cx="6" cy="-10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="12" cy="0" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="6" cy="10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="16" cy="-8" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="16" cy="9" rx="1.6" ry="2.6" fill="#111827"/></g></g></g></g>
-  <g transform="translate(250 125)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.419;0.42;0.6;1" dur="6s" begin="0.0s" repeatCount="indefinite" /><circle r="4.5" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;45.3 8.0;45.3 28.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;26.4 37.7;26.4 57.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8.0 45.3;-8.0 65.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-37.7 26.4;-37.7 46.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-45.3 -8.0;-45.3 12.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-26.4 -37.7;-26.4 -17.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.0 -45.3;8.0 -25.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#F43F5E"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;37.7 -26.4;37.7 -6.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="0.0s" repeatCount="indefinite"/></circle></g></g>
-  <g opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.39999999999999997;0.42;0.51;1" dur="6s" begin="0.0s" repeatCount="indefinite" />
-    <line x1="163.9" y1="84.9" x2="336.1" y2="165.1" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="0.0s" repeatCount="indefinite" /></line>
-    <line x1="163.9" y1="84.9" x2="336.1" y2="165.1" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity=".35" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="0.0s" repeatCount="indefinite" /></line>
-  </g>
-  <g transform="translate(292 91)"><text class="pop" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44999999999999996;0.62;1" dur="6s" begin="0.0s" repeatCount="indefinite" /><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30" keyTimes="0;0.42;0.62" dur="6s" begin="0.0s" repeatCount="indefinite"/>+10</text></g>
-  <!-- orange -->
-  <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.42" dur="6s" begin="-1.5s" repeatCount="indefinite" calcMode="discrete"/><animateMotion path="M330 340 Q355.0 40 380 80" dur="6s" begin="-1.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.42;1" calcMode="spline" keySplines="0.2 0.7 0.4 1;0 0 1 1"/><g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="6s" begin="-1.5s" repeatCount="indefinite"/><circle r="26" fill="#F97316"/><circle r="26" fill="none" stroke="#EA580C" stroke-dasharray="1 5" stroke-width="2"/><circle cx="-9.1" cy="-9.1" r="5" fill="#fff" opacity=".3"/></g></g>
-  <g transform="translate(380 80)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.419;0.42;0.9;1" dur="6s" begin="-1.5s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-27.5 -20;-55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-1.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-30;-30;-150" keyTimes="0;0.42;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/><path d="M0 -26 A26 26 0 0 0 0 26 Z" fill="#F97316"/><path d="M0 -21.32 A21.32 21.32 0 0 0 0 21.32 Z" fill="#FDBA74"/><ellipse cx="-6" cy="-10" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="-12" cy="0" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="-6" cy="10" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="-16" cy="-8" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="-16" cy="9" rx="1.6" ry="2.6" fill="#FFF7ED"/></g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;27.5 -20;55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-1.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-30;-30;110" keyTimes="0;0.42;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/><path d="M0 -26 A26 26 0 0 1 0 26 Z" fill="#F97316"/><path d="M0 -21.32 A21.32 21.32 0 0 1 0 21.32 Z" fill="#FDBA74"/><ellipse cx="6" cy="-10" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="12" cy="0" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="6" cy="10" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="16" cy="-8" rx="1.6" ry="2.6" fill="#FFF7ED"/><ellipse cx="16" cy="9" rx="1.6" ry="2.6" fill="#FFF7ED"/></g></g></g></g>
-  <g transform="translate(380 80)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.419;0.42;0.6;1" dur="6s" begin="-1.5s" repeatCount="indefinite" /><circle r="4.5" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;45.3 8.0;45.3 28.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;26.4 37.7;26.4 57.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8.0 45.3;-8.0 65.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-37.7 26.4;-37.7 46.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-45.3 -8.0;-45.3 12.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-26.4 -37.7;-26.4 -17.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.0 -45.3;8.0 -25.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#FDBA74"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;37.7 -26.4;37.7 -6.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-1.5s" repeatCount="indefinite"/></circle></g></g>
-  <g opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.39999999999999997;0.42;0.51;1" dur="6s" begin="-1.5s" repeatCount="indefinite" />
-    <line x1="297.7" y1="127.5" x2="462.3" y2="32.5" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-1.5s" repeatCount="indefinite" /></line>
-    <line x1="297.7" y1="127.5" x2="462.3" y2="32.5" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity=".35" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-1.5s" repeatCount="indefinite" /></line>
-  </g>
-  <g transform="translate(414 54)"><text class="pop" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44999999999999996;0.62;1" dur="6s" begin="-1.5s" repeatCount="indefinite" /><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30" keyTimes="0;0.42;0.62" dur="6s" begin="-1.5s" repeatCount="indefinite"/>+10</text></g>
-  <!-- apple -->
-  <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.42" dur="6s" begin="-3.0s" repeatCount="indefinite" calcMode="discrete"/><animateMotion path="M560 340 Q580.0 65 600 105" dur="6s" begin="-3.0s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.42;1" calcMode="spline" keySplines="0.2 0.7 0.4 1;0 0 1 1"/><g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="6s" begin="-3.0s" repeatCount="indefinite"/><circle r="25" fill="#DC2626"/><path d="M0 -25 q2 -10 8 -12" stroke="#78350F" stroke-width="3" fill="none"/><ellipse cx="9" cy="-31" rx="7" ry="3.5" fill="#22C55E" transform="rotate(-25 9 -31)"/><ellipse cx="-10.0" cy="-10.0" rx="5" ry="8" fill="#fff" opacity=".25"/></g></g>
-  <g transform="translate(600 105)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.419;0.42;0.9;1" dur="6s" begin="-3.0s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-27.5 -20;-55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-3.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="40;40;-80" keyTimes="0;0.42;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/><path d="M0 -25 A25 25 0 0 0 0 25 Z" fill="#DC2626"/><path d="M0 -20.5 A20.5 20.5 0 0 0 0 20.5 Z" fill="#FEF3C7"/><ellipse cx="-6" cy="-10" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="-12" cy="0" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="-6" cy="10" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="-16" cy="-8" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="-16" cy="9" rx="1.6" ry="2.6" fill="#78350F"/></g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;27.5 -20;55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-3.0s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="40;40;180" keyTimes="0;0.42;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/><path d="M0 -25 A25 25 0 0 1 0 25 Z" fill="#DC2626"/><path d="M0 -20.5 A20.5 20.5 0 0 1 0 20.5 Z" fill="#FEF3C7"/><ellipse cx="6" cy="-10" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="12" cy="0" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="6" cy="10" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="16" cy="-8" rx="1.6" ry="2.6" fill="#78350F"/><ellipse cx="16" cy="9" rx="1.6" ry="2.6" fill="#78350F"/></g></g></g></g>
-  <g transform="translate(600 105)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.419;0.42;0.6;1" dur="6s" begin="-3.0s" repeatCount="indefinite" /><circle r="4.5" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;45.3 8.0;45.3 28.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;26.4 37.7;26.4 57.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8.0 45.3;-8.0 65.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-37.7 26.4;-37.7 46.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-45.3 -8.0;-45.3 12.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-26.4 -37.7;-26.4 -17.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.0 -45.3;8.0 -25.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#FEF3C7"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;37.7 -26.4;37.7 -6.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-3.0s" repeatCount="indefinite"/></circle></g></g>
-  <g opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.39999999999999997;0.42;0.51;1" dur="6s" begin="-3.0s" repeatCount="indefinite" />
-    <line x1="527.2" y1="43.9" x2="672.8" y2="166.1" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-3.0s" repeatCount="indefinite" /></line>
-    <line x1="527.2" y1="43.9" x2="672.8" y2="166.1" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity=".35" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-3.0s" repeatCount="indefinite" /></line>
-  </g>
-  <g transform="translate(633 80)"><text class="pop" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44999999999999996;0.62;1" dur="6s" begin="-3.0s" repeatCount="indefinite" /><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30" keyTimes="0;0.42;0.62" dur="6s" begin="-3.0s" repeatCount="indefinite"/>+10</text></g>
-  <!-- kiwi -->
-  <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.42" dur="6s" begin="-4.5s" repeatCount="indefinite" calcMode="discrete"/><animateMotion path="M760 340 Q740.0 45 720 85" dur="6s" begin="-4.5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.42;1" calcMode="spline" keySplines="0.2 0.7 0.4 1;0 0 1 1"/><g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="6s" begin="-4.5s" repeatCount="indefinite"/><ellipse rx="26.400000000000002" ry="24" fill="#854D0E"/><ellipse rx="26.400000000000002" ry="24" fill="none" stroke="#713F12" stroke-dasharray="2 4"/></g></g>
-  <g transform="translate(720 85)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.419;0.42;0.9;1" dur="6s" begin="-4.5s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-27.5 -20;-55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-4.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-20;-20;-140" keyTimes="0;0.42;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/><path d="M0 -24 A24 24 0 0 0 0 24 Z" fill="#854D0E"/><path d="M0 -19.68 A19.68 19.68 0 0 0 0 19.68 Z" fill="#84CC16"/><ellipse cx="-6" cy="-10" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="-12" cy="0" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="-6" cy="10" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="-16" cy="-8" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="-16" cy="9" rx="1.6" ry="2.6" fill="#1C1917"/></g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;27.5 -20;55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-4.5s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="-20;-20;120" keyTimes="0;0.42;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/><path d="M0 -24 A24 24 0 0 1 0 24 Z" fill="#854D0E"/><path d="M0 -19.68 A19.68 19.68 0 0 1 0 19.68 Z" fill="#84CC16"/><ellipse cx="6" cy="-10" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="12" cy="0" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="6" cy="10" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="16" cy="-8" rx="1.6" ry="2.6" fill="#1C1917"/><ellipse cx="16" cy="9" rx="1.6" ry="2.6" fill="#1C1917"/></g></g></g></g>
-  <g transform="translate(720 85)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.419;0.42;0.6;1" dur="6s" begin="-4.5s" repeatCount="indefinite" /><circle r="4.5" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;45.3 8.0;45.3 28.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;26.4 37.7;26.4 57.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8.0 45.3;-8.0 65.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-37.7 26.4;-37.7 46.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-45.3 -8.0;-45.3 12.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-26.4 -37.7;-26.4 -17.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.0 -45.3;8.0 -25.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#84CC16"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;37.7 -26.4;37.7 -6.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-4.5s" repeatCount="indefinite"/></circle></g></g>
-  <g opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.39999999999999997;0.42;0.51;1" dur="6s" begin="-4.5s" repeatCount="indefinite" />
-    <line x1="630.7" y1="117.5" x2="809.3" y2="52.5" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-4.5s" repeatCount="indefinite" /></line>
-    <line x1="630.7" y1="117.5" x2="809.3" y2="52.5" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity=".35" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-4.5s" repeatCount="indefinite" /></line>
-  </g>
-  <g transform="translate(752 61)"><text class="pop" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44999999999999996;0.62;1" dur="6s" begin="-4.5s" repeatCount="indefinite" /><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30" keyTimes="0;0.42;0.62" dur="6s" begin="-4.5s" repeatCount="indefinite"/>+10</text></g>
-  <!-- bug -->
-  <g><animate attributeName="opacity" values="1;0" keyTimes="0;0.42" dur="6s" begin="-2.2s" repeatCount="indefinite" calcMode="discrete"/><animateMotion path="M880 340 Q870.0 70 860 110" dur="6s" begin="-2.2s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.42;1" calcMode="spline" keySplines="0.2 0.7 0.4 1;0 0 1 1"/><g><animateTransform attributeName="transform" type="rotate" values="0;200" dur="6s" begin="-2.2s" repeatCount="indefinite"/><ellipse rx="22" ry="18.7" fill="#EF4444"/><line x1="0" y1="-18.7" x2="0" y2="18.7" stroke="#111827" stroke-width="2"/><circle cx="0" cy="-20.9" r="8.8" fill="#111827"/><circle cx="-8" cy="-4" r="4" fill="#111827"/><circle cx="8" cy="6" r="4" fill="#111827"/><circle cx="-7" cy="10" r="3" fill="#111827"/><circle cx="9" cy="-8" r="3" fill="#111827"/><g stroke="#111827" stroke-width="2"><line x1="-22" y1="-4" x2="-30" y2="-10"/><line x1="22" y1="-4" x2="30" y2="-10"/><line x1="-22" y1="8" x2="-30" y2="14"/><line x1="22" y1="8" x2="30" y2="14"/></g></g></g>
-  <g transform="translate(860 110)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.419;0.42;0.9;1" dur="6s" begin="-2.2s" repeatCount="indefinite" /><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-27.5 -20;-55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-2.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="15;15;-105" keyTimes="0;0.42;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/><path d="M0 -22 A22 22 0 0 0 0 22 Z" fill="#EF4444"/><path d="M0 -18.04 A18.04 18.04 0 0 0 0 18.04 Z" fill="#FCA5A5"/><ellipse cx="-6" cy="-10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-12" cy="0" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-6" cy="10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-16" cy="-8" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="-16" cy="9" rx="1.6" ry="2.6" fill="#111827"/></g></g><g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;27.5 -20;55 230" keyTimes="0;0.42;0.5;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.8 0.4 1;0.5 0 1 1" dur="6s" begin="-2.2s" repeatCount="indefinite"/><g><animateTransform attributeName="transform" type="rotate" values="15;15;155" keyTimes="0;0.42;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/><path d="M0 -22 A22 22 0 0 1 0 22 Z" fill="#EF4444"/><path d="M0 -18.04 A18.04 18.04 0 0 1 0 18.04 Z" fill="#FCA5A5"/><ellipse cx="6" cy="-10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="12" cy="0" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="6" cy="10" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="16" cy="-8" rx="1.6" ry="2.6" fill="#111827"/><ellipse cx="16" cy="9" rx="1.6" ry="2.6" fill="#111827"/></g></g></g></g>
-  <g transform="translate(860 110)"><g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.419;0.42;0.6;1" dur="6s" begin="-2.2s" repeatCount="indefinite" /><circle r="4.5" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;45.3 8.0;45.3 28.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;26.4 37.7;26.4 57.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-8.0 45.3;-8.0 65.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-37.7 26.4;-37.7 46.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-45.3 -8.0;-45.3 12.0" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;-26.4 -37.7;-26.4 -17.7" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="4.5" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;8.0 -45.3;8.0 -25.3" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#FCA5A5"><animateTransform attributeName="transform" type="translate" values="0 0;0 0;37.7 -26.4;37.7 -6.4" keyTimes="0;0.42;0.52;1" dur="6s" begin="-2.2s" repeatCount="indefinite"/></circle></g></g>
-  <g opacity="0" filter="url(#glow)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.39999999999999997;0.42;0.51;1" dur="6s" begin="-2.2s" repeatCount="indefinite" />
-    <line x1="768.2" y1="85.4" x2="951.8" y2="134.6" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-2.2s" repeatCount="indefinite" /></line>
-    <line x1="768.2" y1="85.4" x2="951.8" y2="134.6" stroke="#38BDF8" stroke-width="12" stroke-linecap="round" opacity=".35" stroke-dasharray="190" stroke-dashoffset="190"><animate attributeName="stroke-dashoffset" values="190;190;0;0" keyTimes="0;0.39999999999999997;0.43;1" dur="6s" begin="-2.2s" repeatCount="indefinite" /></line>
-  </g>
-  <g transform="translate(900 88)"><text class="pop" fill="#34D399" text-anchor="end" opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44999999999999996;0.62;1" dur="6s" begin="-2.2s" repeatCount="indefinite" /><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -30" keyTimes="0;0.42;0.62" dur="6s" begin="-2.2s" repeatCount="indefinite"/>bug fixed ✓</text></g>
-  </g>
-</svg>
+<a href="https://www.linkedin.com/in/vinayaka-h-3b8823334"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vinayakah47@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Vinayaka471"><img src="https://img.shields.io/github/followers/Vinayaka471?label=Followers&style=for-the-badge&logo=github&color=1E293B" /></a>
+<img src="https://komarev.com/ghpvc/?username=Vinayaka471&label=Profile%20Views&style=for-the-badge&color=38BDF8" />
+
+</div>
+
+<br/>
+
+<p align="center">
+  <img src="./github-profile/assets/anime-night-coding.svg" width="100%" alt="Anime-style night scene: a developer coding on a rooftop with a cat while sakura petals fall" />
+</p>
+
+<br/>
+
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
+
+I'm a **Full-Stack and Mobile App Developer** with a degree in Information Science and Engineering from **PESITM, Shivamogga**.
+
+I like owning a product end to end — designing the database, writing the backend APIs, and shipping the web and mobile apps that sit on top.
+
+- 📱 Cross-platform apps with **Flutter**
+- ⚙️ Backend services in **Go**, **Laravel** and **Java**
+- ⚡ Real-time systems — WebSockets, WebRTC, Redis
+- 🤖 AI apps for **Kannada, Hindi, Tamil, Telugu & Malayalam** users
+- 🧠 Currently sharpening system design and DSA
+
+</td>
+<td width="45%" valign="top">
+
+```yaml
+name: Vinayaka H
+role: Full-Stack & Mobile Developer
+location: Karnataka, India
+education: B.E. ISE — PESITM Shivamogga
+
+focus:
+  - Backend engineering
+  - Scalable architectures
+  - Real-time applications
+
+open_to:
+  - Full-time roles
+  - Freelance projects
+  - Collaborations
+```
+
+</td>
+</tr>
+</table>
+
+## 💼 Why Work With Me
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🧩 End-to-End Ownership
+Database design → backend APIs → web & mobile apps. One person, the whole product.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ⚡ Real-Time Systems
+Chat, media, push notifications and voice/video calls with WebSockets, WebRTC & Redis.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🌏 Built for Bharat
+AI apps in Kannada, Hindi, Tamil, Telugu & Malayalam for regional-language users.
+
+</td>
+</tr>
+</table>
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 Messenger Platform
+Real-time messaging with OTP login, media sharing, push notifications, and voice/video calls.
+
+<img src="https://skillicons.dev/icons?i=flutter,go,nextjs,postgres,redis,docker" height="32" />
+
+`WebSockets` `WebRTC` `Real-time`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Navodaya & Morarji Exam Prep
+Student app, web learning portal and admin panel for entrance exam preparation (Navodaya, Morarji, NMMS, NTSE).
+
+<img src="https://skillicons.dev/icons?i=flutter,laravel,mysql" height="32" />
+
+<a href="https://github.com/Vinayaka471/Navodaya-Morarji-App-and-Website"><img src="https://img.shields.io/badge/View_Repo-1E293B?style=flat-square&logo=github" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 NearByBooks
+A local marketplace connecting second-hand book buyers and sellers in their own area, with full admin tooling.
+
+<img src="https://skillicons.dev/icons?i=laravel,php,mysql,bootstrap" height="32" />
+
+<a href="https://github.com/Vinayaka471/Nearby-Books"><img src="https://img.shields.io/badge/View_Repo-1E293B?style=flat-square&logo=github" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Multilingual AI Apps
+AI-powered conversations in Kannada, Hindi, Tamil, Telugu and Malayalam — making AI usable for regional language speakers.
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase" height="32" />
+
+`LLM APIs` `Indian Languages`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&perline=10" />
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css,bootstrap&perline=10" />
+
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=go,laravel,php,java,spring,python&perline=10" />
+
+**Databases & Infra**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,firebase,docker,cloudflare&perline=10" />
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=10" />
+
+</div>
+
+## 🤖 Shipping with AI
+
+<p align="center">
+  <img src="./github-profile/assets/ai-coding.svg" width="100%" alt="Animated editor where code types itself while an AI copilot suggests the next line" />
+</p>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Vinayaka471&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinayaka471&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0F172A&title_color=38BDF8" />
+
+<img width="80%" src="https://streak-stats.demolab.com/?user=Vinayaka471&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vinayaka471&bg_color=0F172A&color=38BDF8&line=1E3A8A&point=FFFFFF&area=true&area_color=38BDF8&hide_border=true" alt="Contribution Graph" />
+
+</div>
+
+## 🖥️ Live Terminal
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=600&color=38BDF8&background=0F172AFF&multiline=true&repeat=true&width=760&height=260&lines=%24+whoami;%3E+vinayaka+--role+full-stack+--role+mobile;%24+cat+stack.txt;%3E+Flutter+%7C+Go+%7C+Laravel+%7C+Next.js+%7C+PostgreSQL+%7C+Redis;%24+git+log+--oneline+-3;%3E+messenger-platform%3A+websockets+%2B+webrtc+calls;%3E+exam-prep%3A+app+%2B+portal+%2B+admin+panel+shipped;%24+.%2Fhire-me.sh+%26%26+echo+%22open+to+work+%E2%9C%94%22" alt="terminal animation" />
+</div>
+
+## 🎮 Bug Slicing Dojo
+
+<p align="center">
+  <img src="./github-profile/assets/fruit-slice.svg" width="100%" alt="Anime-style fruit slicing game: fruits and a bug fly up and get sliced by a glowing katana" />
+</p>
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+**Have an interesting project or job opportunity?** I'm always happy to talk with developers, recruiters and people building meaningful products.
+
+<a href="https://www.linkedin.com/in/vinayaka-h-3b8823334"><img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:vinayakah47@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=120&section=footer" width="100%" />
