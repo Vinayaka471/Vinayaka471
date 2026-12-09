@@ -184,10 +184,10 @@ AI-powered conversations in Kannada, Hindi, Tamil, Telugu and Malayalam — maki
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=600&color=38BDF8&background=0F172AFF&multiline=true&repeat=true&width=760&height=260&lines=%24+whoami;%3E+vinayaka+--role+full-stack+--role+mobile;%24+cat+stack.txt;%3E+Flutter+%7C+Go+%7C+Laravel+%7C+Next.js+%7C+PostgreSQL+%7C+Redis;%24+git+log+--oneline+-3;%3E+messenger-platform%3A+websockets+%2B+webrtc+calls;%3E+exam-prep%3A+app+%2B+portal+%2B+admin+panel+shipped;%24+.%2Fhire-me.sh+%26%26+echo+%22open+to+work+%E2%9C%94%22" alt="terminal animation" />
 </div>
 
-## 🎮 Bug Slicing Dojo
+## ⚔️ Player Status
 
 <p align="center">
-  <img src="./github-profile/assets/fruit-slice.svg" width="100%" alt="Anime-style fruit slicing game: fruits and a bug fly up and get sliced by a glowing katana" />
+  <img src="./github-profile/assets/rpg-status.svg" width="100%" alt="Anime RPG-style status screen: skills unlocking, projects marked as cleared quests, and a new quest to hire Vinayaka" />
 </p>
 
 ## 🤝 Let's Connect
