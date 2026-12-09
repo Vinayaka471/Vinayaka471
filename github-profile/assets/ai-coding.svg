@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/>
+      <stop offset="1" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .mono { font: 500 15px 'JetBrains Mono','Fira Code',Consolas,monospace; }
+    .small { font: 500 12px 'JetBrains Mono','Fira Code',Consolas,monospace; }
+    .chat { font: 500 13px 'Segoe UI','Inter',system-ui,sans-serif; }
+    .ln { fill: #334155; }
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-6px) } }
+    .spark { animation: spark 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes spark { 0%,100% { opacity: .3; transform: scale(.7) rotate(0) } 50% { opacity: 1; transform: scale(1.1) rotate(45deg) } }
+    .pulse { animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+    .dash { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20 } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <g clip-path="url(#frame)">
+  <rect width="1000" height="340" fill="url(#bg)"/>
+
+  <!-- background neural net -->
+  <g stroke="#1E3A8A" stroke-width="1" opacity=".6">
+    <line class="dash" x1="40" y1="300" x2="160" y2="330"/>
+    <line class="dash" x1="580" y1="20" x2="650" y2="50" style="animation-delay:-.4s"/>
+    <line class="dash" x1="960" y1="300" x2="900" y2="330" style="animation-delay:-.8s"/>
+  </g>
+
+
+  <!-- editor window -->
+  <rect x="24" y="22" width="600" height="296" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <rect x="24" y="22" width="600" height="34" rx="12" fill="#111C33"/>
+  <rect x="24" y="44" width="600" height="12" fill="#111C33"/>
+  <circle cx="46" cy="39" r="6" fill="#F87171"/>
+  <circle cx="66" cy="39" r="6" fill="#FBBF24"/>
+  <circle cx="86" cy="39" r="6" fill="#34D399"/>
+  <rect x="110" y="28" width="96" height="28" rx="6" fill="#0F172A"/>
+  <text x="124" y="47" class="small" fill="#E2E8F0">main.go</text>
+  <text x="222" y="47" class="small" fill="#475569">hub.go</text>
+  <text x="290" y="47" class="small" fill="#475569">calls.go</text>
+
+  <text x="40" y="92" class="mono ln" text-anchor="end">1</text>
+  <text x="40" y="118" class="mono ln" text-anchor="end">2</text>
+  <text x="40" y="144" class="mono ln" text-anchor="end">3</text>
+  <text x="40" y="170" class="mono ln" text-anchor="end">4</text>
+  <text x="40" y="196" class="mono ln" text-anchor="end">5</text>
+  <text x="40" y="222" class="mono ln" text-anchor="end">6</text>
+  <text x="40" y="248" class="mono ln" text-anchor="end">7</text>
+  <text x="40" y="274" class="mono ln" text-anchor="end">8</text>
+  <clipPath id="l0"><rect x="70" y="75" height="24" width="0"><animate attributeName="width" values="0;0;112.60000000000001;112.60000000000001;0" keyTimes="0.000;0.020;0.070;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="92" class="mono" xml:space="preserve" clip-path="url(#l0)"><tspan fill="#F472B6">package</tspan><tspan fill="#E2E8F0"> main</tspan></text>
+  <clipPath id="l2"><rect x="70" y="127" height="24" width="0"><animate attributeName="width" values="0;0;121.65;121.65;0" keyTimes="0.000;0.090;0.140;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="144" class="mono" xml:space="preserve" clip-path="url(#l2)"><tspan fill="#F472B6">func</tspan><tspan fill="#38BDF8"> main</tspan><tspan fill="#94A3B8">() {</tspan></text>
+  <clipPath id="l3"><rect x="70" y="153" height="24" width="0"><animate attributeName="width" values="0;0;221.20000000000002;221.20000000000002;0" keyTimes="0.000;0.160;0.250;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="170" class="mono" xml:space="preserve" clip-path="url(#l3)"><tspan fill="#E2E8F0">    hub </tspan><tspan fill="#94A3B8">:=</tspan><tspan fill="#38BDF8"> NewHub</tspan><tspan fill="#94A3B8">(redis)</tspan></text>
+  <clipPath id="l4"><rect x="70" y="179" height="24" width="0"><animate attributeName="width" values="0;0;148.8;148.8;0" keyTimes="0.000;0.270;0.330;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="196" class="mono" xml:space="preserve" clip-path="url(#l4)"><tspan fill="#F472B6">    go</tspan><tspan fill="#E2E8F0"> hub.</tspan><tspan fill="#38BDF8">Run</tspan><tspan fill="#94A3B8">()</tspan></text>
+  <clipPath id="l5"><rect x="70" y="205" height="24" width="0"><animate attributeName="width" values="0;0;338.85;338.85;0" keyTimes="0.000;0.555;0.565;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="222" class="mono" xml:space="preserve" clip-path="url(#l5)"><tspan fill="#E2E8F0">    http.</tspan><tspan fill="#38BDF8">HandleFunc</tspan><tspan fill="#94A3B8">(</tspan><tspan fill="#A3E635">&quot;/ws&quot;</tspan><tspan fill="#94A3B8">, hub.Serve)</tspan></text>
+  <clipPath id="l6"><rect x="70" y="231" height="24" width="0"><animate attributeName="width" values="0;0;438.40000000000003;438.40000000000003;0" keyTimes="0.000;0.600;0.720;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="248" class="mono" xml:space="preserve" clip-path="url(#l6)"><tspan fill="#E2E8F0">    log.</tspan><tspan fill="#38BDF8">Fatal</tspan><tspan fill="#94A3B8">(http.</tspan><tspan fill="#38BDF8">ListenAndServe</tspan><tspan fill="#94A3B8">(</tspan><tspan fill="#A3E635">&quot;:8080&quot;</tspan><tspan fill="#94A3B8">, nil))</tspan></text>
+  <clipPath id="l7"><rect x="70" y="257" height="24" width="0"><animate attributeName="width" values="0;0;13.05;13.05;0" keyTimes="0.000;0.740;0.760;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect></clipPath>
+  <text x="70" y="274" class="mono" xml:space="preserve" clip-path="url(#l7)"><tspan fill="#94A3B8">}</tspan></text>
+  <text x="70" y="222" class="mono" fill="#475569" font-style="italic" xml:space="preserve" opacity="0">    http.HandleFunc(&quot;/ws&quot;, hub.Serve)
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.400;0.420;0.550;0.555;1.000" dur="12s" repeatCount="indefinite"/></text>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.440;0.460;0.555;0.570;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="420" y="206" width="118" height="22" rx="5" fill="#1E293B" stroke="#38BDF8"/>
+    <text x="430" y="222" class="small" fill="#7DD3FC">Tab ⇥ to accept</text>
+  </g>
+  <rect x="25" y="204" width="598" height="25" fill="#38BDF8" opacity="0">
+    <animate attributeName="opacity" values="0;0;0.14;0.14;0;0" keyTimes="0.000;0.400;0.420;0.570;0.600;1.000" dur="12s" repeatCount="indefinite"/></rect>
+
+  <rect x="24" y="294" width="600" height="24" fill="#111C33"/>
+  <rect x="24" y="306" width="600" height="12" rx="0" fill="#111C33"/>
+  <circle class="pulse" cx="42" cy="306" r="4" fill="#A78BFA"/>
+  <text x="54" y="310" class="small" fill="#94A3B8">AI pair: online</text>
+  <rect x="380" y="301" width="160" height="8" rx="4" fill="#1E293B"/>
+  <rect x="380" y="301" height="8" rx="4" fill="#34D399" width="0"><animate attributeName="width" values="0;0;160;160;0" keyTimes="0.000;0.800;0.900;0.950;1.000" dur="12s" repeatCount="indefinite"/></rect>
+  <text x="552" y="310" class="small" fill="#34D399" opacity="0">tests ✓<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.000;0.900;0.910;0.950;1.000" dur="12s" repeatCount="indefinite"/></text>
+
+
+  <!-- AI chat panel -->
+  <g class="float">
+  <rect x="648" y="22" width="328" height="296" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <circle cx="676" cy="48" r="13" fill="url(#aiGrad)"/>
+  <path class="spark" d="M676 40 L679 46 L685 48 L679 50 L676 56 L673 50 L667 48 L673 46 Z" fill="#fff"/>
+  <text x="698" y="45" class="chat" fill="#E2E8F0" font-weight="700">AI Copilot</text>
+  <text x="698" y="61" class="small" fill="#64748B">pairing on messenger-platform</text>
+  <line x1="660" y1="74" x2="964" y2="74" stroke="#1E293B"/>
+
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.000;0.340;0.360;0.950;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="660" y="86" width="250" height="44" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity=".5"/>
+    <text x="672" y="106" class="chat" fill="#E2E8F0">✦ Want a WebSocket hub</text>
+    <text x="672" y="123" class="chat" fill="#E2E8F0">with Redis pub/sub?</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.000;0.380;0.400;0.950;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="752" y="140" width="212" height="28" rx="10" fill="#1E3A8A" stroke="none" stroke-opacity=".5"/>
+    <text x="764" y="160" class="chat" fill="#BFDBFE">yes, add the /ws route</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.000;0.420;0.440;0.950;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="660" y="178" width="270" height="44" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity=".5"/>
+    <text x="672" y="198" class="chat" fill="#E2E8F0">✦ Suggested line 6 — press Tab</text>
+    <text x="672" y="215" class="chat" fill="#7DD3FC">to accept ↵</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.000;0.840;0.860;0.950;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="660" y="232" width="270" height="44" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-opacity=".5"/>
+    <text x="672" y="252" class="chat" fill="#E2E8F0">✦ Server wired up. Running</text>
+    <text x="672" y="269" class="chat" fill="#34D399">tests… all passing ✓</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;1;1;0;0" keyTimes="0.000;0.290;0.300;0.340;0.345;0.780;0.790;0.840;0.845;1.000" dur="12s" repeatCount="indefinite"/>
+    <rect x="660" y="286" width="56" height="22" rx="11" fill="#1E293B"/>
+    <circle class="pulse" cx="676" cy="297" r="3" fill="#94A3B8"/>
+    <circle class="pulse" cx="688" cy="297" r="3" fill="#94A3B8" style="animation-delay:.2s"/>
+    <circle class="pulse" cx="700" cy="297" r="3" fill="#94A3B8" style="animation-delay:.4s"/>
+  </g>
+  <text x="900" y="302" class="small" fill="#38BDF8">▌<tspan class="caret"> </tspan></text>
+  </g>
+  <path class="spark" style="animation-delay:0s" d="M632 7 L634 12 L639 14 L634 16 L632 21 L630 16 L625 14 L630 12 Z" fill="#A78BFA"/>
+  <path class="spark" style="animation-delay:-0.7s" d="M980 153 L982 158 L987 160 L982 162 L980 167 L978 162 L973 160 L978 158 Z" fill="#A78BFA"/>
+  <path class="spark" style="animation-delay:-1.3s" d="M20 193 L22 198 L27 200 L22 202 L20 207 L18 202 L13 200 L18 198 Z" fill="#A78BFA"/>
+  <path class="spark" style="animation-delay:-0.4s" d="M630 323 L632 328 L637 330 L632 332 L630 337 L628 332 L623 330 L628 328 Z" fill="#A78BFA"/>
+  </g>
+</svg>
