@@ -18,6 +18,12 @@
 
 <br/>
 
+<p align="center">
+  <img src="./github-profile/assets/anime-night-coding.svg" width="100%" alt="Anime-style night scene: a developer coding on a rooftop with a cat while sakura petals fall" />
+</p>
+
+<br/>
+
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
 <table>
@@ -53,6 +59,31 @@ open_to:
   - Freelance projects
   - Collaborations
 ```
+
+</td>
+</tr>
+</table>
+
+## 💼 Why Work With Me
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 🧩 End-to-End Ownership
+Database design → backend APIs → web & mobile apps. One person, the whole product.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### ⚡ Real-Time Systems
+Chat, media, push notifications and voice/video calls with WebSockets, WebRTC & Redis.
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 🌏 Built for Bharat
+AI apps in Kannada, Hindi, Tamil, Telugu & Malayalam for regional-language users.
 
 </td>
 </tr>
@@ -128,6 +159,12 @@ AI-powered conversations in Kannada, Hindi, Tamil, Telugu and Malayalam — maki
 
 </div>
 
+## 🤖 Shipping with AI
+
+<p align="center">
+  <img src="./github-profile/assets/ai-coding.svg" width="100%" alt="Animated editor where code types itself while an AI copilot suggests the next line" />
+</p>
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -146,6 +183,12 @@ AI-powered conversations in Kannada, Hindi, Tamil, Telugu and Malayalam — maki
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2200&pause=600&color=38BDF8&background=0F172AFF&multiline=true&repeat=true&width=760&height=260&lines=%24+whoami;%3E+vinayaka+--role+full-stack+--role+mobile;%24+cat+stack.txt;%3E+Flutter+%7C+Go+%7C+Laravel+%7C+Next.js+%7C+PostgreSQL+%7C+Redis;%24+git+log+--oneline+-3;%3E+messenger-platform%3A+websockets+%2B+webrtc+calls;%3E+exam-prep%3A+app+%2B+portal+%2B+admin+panel+shipped;%24+.%2Fhire-me.sh+%26%26+echo+%22open+to+work+%E2%9C%94%22" alt="terminal animation" />
 </div>
+
+## 🎮 Bug Slicing Dojo
+
+<p align="center">
+  <img src="./github-profile/assets/fruit-slice.svg" width="100%" alt="Anime-style fruit slicing game: fruits and a bug fly up and get sliced by a glowing katana" />
+</p>
 
 ## 🤝 Let's Connect
 
